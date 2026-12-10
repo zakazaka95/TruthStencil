@@ -1,0 +1,175 @@
+{
+  "name": "TruthStencil",
+  "state": "COMPLETE",
+  "address": "0xe08188a924A307D145B93783e996f054bF6d322D",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0xe08188a924A307D145B93783e996f054bF6d322D",
+  "sourceSha256": "9610fcbbefcdfde058644430ed7479c4d13bedcd9707fd69fdae4885d9142643",
+  "sourceFile": "truthstencil/TruthStencil.py",
+  "deploymentTxHash": "0x061786fbc6f5b83a8214a108437e0d826a0902c781a27dd69460a36bdc0d21e4",
+  "isolatedTestOwner": "0xAf6940620B975f8248A1a23a8Af011ff4505fe70",
+  "deployedSourceVerified": true,
+  "transactions": {
+    "deployment": {
+      "hash": "0x061786fbc6f5b83a8214a108437e0d826a0902c781a27dd69460a36bdc0d21e4",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x061786fbc6f5b83a8214a108437e0d826a0902c781a27dd69460a36bdc0d21e4"
+    },
+    "open": {
+      "hash": "0xed11572f9d9f6c5295f4d8187997ed1d75fd82600b6057181dbb4baecc828135",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xed11572f9d9f6c5295f4d8187997ed1d75fd82600b6057181dbb4baecc828135",
+      "consensusAccepted": true
+    },
+    "assess": {
+      "hash": "0x4b5f1279ed2c82a4c6a1fd0a0d3373ff7c0dc8496641787103d9fecc178e0976",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x4b5f1279ed2c82a4c6a1fd0a0d3373ff7c0dc8496641787103d9fecc178e0976",
+      "consensusAccepted": true,
+      "successful": true,
+      "status": "FINALIZED"
+    },
+    "activate": {
+      "hash": "0xdddb8d2af84f0538d77da5caa4393282b99df5349a2f75138811ce8fc4b98a24",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xdddb8d2af84f0538d77da5caa4393282b99df5349a2f75138811ce8fc4b98a24",
+      "consensusAccepted": true,
+      "successful": true,
+      "status": "FINALIZED"
+    }
+  },
+  "assessment": {
+    "attempts": 1,
+    "certificate": null,
+    "certificate_hash": null,
+    "locked": {
+      "flags": [
+        {
+          "direction": "POSITIVE",
+          "meaning": "All required technical tests passed",
+          "name": "tests"
+        },
+        {
+          "direction": "NEGATIVE",
+          "meaning": "An unresolved release blocker exists",
+          "name": "blocker"
+        }
+      ],
+      "id": 0,
+      "owner": "0xaf6940620b975f8248a1a23a8af011ff4505fe70",
+      "policy": "Allow only when tests are true and blocker is false.",
+      "purpose": "Synthetic release gate"
+    },
+    "policy_hash": "1d525e7e17d13e58b78c45a65d5284fd62713b62a13e345feba6e77e3998ca35",
+    "receipt": {
+      "analysis": {
+        "minimal_allow": [
+          3
+        ],
+        "monotone": true,
+        "negative_mask": 2,
+        "witness": null
+      },
+      "attempt": 1,
+      "decision": "CERTIFIED",
+      "inspected_bytes": 1818,
+      "policy_hash": "1d525e7e17d13e58b78c45a65d5284fd62713b62a13e345feba6e77e3998ca35",
+      "prompt_hash": "ac4ed4aa9a283ec13831c4336a2b98d38a18dfd3fd8011fd5df32ce6efc31fe5",
+      "schema": "truthstencil-v1",
+      "table": [
+        "DENY",
+        "ALLOW",
+        "DENY",
+        "DENY"
+      ],
+      "truncated": false
+    },
+    "receipt_hash": "bd1c2da7cffc87efaa8abd243d16f9689bc7e5cd7341aac7869e64ba4314ca03",
+    "status": "CERTIFIED"
+  },
+  "finalState": {
+    "attempts": 1,
+    "certificate": {
+      "flags": [
+        {
+          "direction": "POSITIVE",
+          "meaning": "All required technical tests passed",
+          "name": "tests"
+        },
+        {
+          "direction": "NEGATIVE",
+          "meaning": "An unresolved release blocker exists",
+          "name": "blocker"
+        }
+      ],
+      "minimal_allow": [
+        3
+      ],
+      "negative_mask": 2,
+      "policy_hash": "1d525e7e17d13e58b78c45a65d5284fd62713b62a13e345feba6e77e3998ca35",
+      "policy_id": 0,
+      "receipt_hash": "bd1c2da7cffc87efaa8abd243d16f9689bc7e5cd7341aac7869e64ba4314ca03"
+    },
+    "certificate_hash": "75dc2911410e126caba623cc1bd3f62eb2b957d5bab52261c1e4390236d40b36",
+    "locked": {
+      "flags": [
+        {
+          "direction": "POSITIVE",
+          "meaning": "All required technical tests passed",
+          "name": "tests"
+        },
+        {
+          "direction": "NEGATIVE",
+          "meaning": "An unresolved release blocker exists",
+          "name": "blocker"
+        }
+      ],
+      "id": 0,
+      "owner": "0xaf6940620b975f8248a1a23a8af011ff4505fe70",
+      "policy": "Allow only when tests are true and blocker is false.",
+      "purpose": "Synthetic release gate"
+    },
+    "policy_hash": "1d525e7e17d13e58b78c45a65d5284fd62713b62a13e345feba6e77e3998ca35",
+    "receipt": {
+      "analysis": {
+        "minimal_allow": [
+          3
+        ],
+        "monotone": true,
+        "negative_mask": 2,
+        "witness": null
+      },
+      "attempt": 1,
+      "decision": "CERTIFIED",
+      "inspected_bytes": 1818,
+      "policy_hash": "1d525e7e17d13e58b78c45a65d5284fd62713b62a13e345feba6e77e3998ca35",
+      "prompt_hash": "ac4ed4aa9a283ec13831c4336a2b98d38a18dfd3fd8011fd5df32ce6efc31fe5",
+      "schema": "truthstencil-v1",
+      "table": [
+        "DENY",
+        "ALLOW",
+        "DENY",
+        "DENY"
+      ],
+      "truncated": false
+    },
+    "receipt_hash": "bd1c2da7cffc87efaa8abd243d16f9689bc7e5cd7341aac7869e64ba4314ca03",
+    "status": "ACTIVE"
+  },
+  "decisions": {
+    "mask1": {
+      "allowed": true,
+      "certificate_hash": "75dc2911410e126caba623cc1bd3f62eb2b957d5bab52261c1e4390236d40b36",
+      "policy_hash": "1d525e7e17d13e58b78c45a65d5284fd62713b62a13e345feba6e77e3998ca35",
+      "scenario_mask": 1
+    },
+    "mask3": {
+      "allowed": false,
+      "certificate_hash": "75dc2911410e126caba623cc1bd3f62eb2b957d5bab52261c1e4390236d40b36",
+      "policy_hash": "1d525e7e17d13e58b78c45a65d5284fd62713b62a13e345feba6e77e3998ca35",
+      "scenario_mask": 3
+    }
+  },
+  "contractAddress": "0xe08188a924A307D145B93783e996f054bF6d322D",
+  "matchingDeployedSource": true,
+  "basicPathSuccessful": true,
+  "localControlledOutputTests": 8,
+  "scope": "One synthetic positive native path; no model accuracy benchmark, external truth authentication or extended edge-case campaign."
+}
